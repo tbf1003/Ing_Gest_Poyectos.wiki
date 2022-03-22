@@ -2,7 +2,7 @@ Somos el equipo de trabajo 101 de la Universidad de Burgos del Grado de Ingenier
 
 Tatiana Bejenaru Forostenco @tbf1003
 
-Como estudiante voy a crear una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
+Como estudiantes vamos a crear una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
 Nuestras principales fuentes bibliográficas son:
 
